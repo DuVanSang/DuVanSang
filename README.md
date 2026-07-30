@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Sang!
 
 🎯 **Aspiring Java Backend Developer**  
-💻 2nd-year IT student | Learning **Java, Spring Boot, SQL Server**  
+💻 3nd-year IT student | Learning **Java, Spring Boot, SQL Server**  
 🚀 Passionate about building scalable backend systems and clean APIs  
 
 ---
